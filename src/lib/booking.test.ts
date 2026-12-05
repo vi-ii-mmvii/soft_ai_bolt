@@ -53,7 +53,7 @@ describe('AC2 — maximum duration of 120 minutes', () => {
   it('rejects 121 minutes', () => {
     const res = validate(600, 721);
     expect(res.ok).toBe(false);
-    expect(res.reason).toMatch(/120 min/i);
+    expect(res.reason).toBe('Unavailable: Booking duration cannot exceed 120 minutes (2 hours maximum).');
   });
 });
 

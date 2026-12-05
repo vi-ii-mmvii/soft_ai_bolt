@@ -96,7 +96,7 @@ export function validateBooking(
   // AC5 – Max duration 2 hours
   const duration = end - start;
   if (duration > 120) {
-    return { ok: false, reason: `Duration is ${duration} min — maximum allowed is 120 min (2 hours).` };
+    return { ok: false, reason: 'Unavailable: Booking duration cannot exceed 120 minutes (2 hours maximum).' };
   }
 
   // Capacity-based overlap: multiple groups can share a room at the same time
